@@ -34,10 +34,25 @@ header {
     text-align: center;
     padding: 2em 0;
     background-position: center;
-    background-size: contain;
     background-size: cover;
     -webkit-mask-image: -webkit-gradient(linear, left top, left bottom, from(rgba(0, 0, 0, 1)), color-stop(70%, rgba(0, 0, 0, 0.8)), to(rgba(0, 0, 0, 0)));
     mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.8) 70%, rgba(0, 0, 0, 0));
+    animation: changeBackground 40s infinite;
+}
+
+@keyframes changeBackground {
+    0%, 100% {
+        background-image: url("images/pier.webp");
+    }
+    25% {
+        background-image: url("images/sun.webp");
+    }
+    50% {
+        background-image: url("images/stones.webp");
+    }
+    75% {
+        background-image: url("images/ripple.webp");
+    }
 }
 
 .spekle {
